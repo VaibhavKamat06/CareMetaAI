@@ -1,0 +1,74 @@
+[
+  [
+    {
+      "text": "Hi",
+      "sender": "user"
+    },
+    {
+      "text": "It's nice to meet you. How's your day going so far?",
+      "sender": "bot"
+    }
+  ],
+  [
+    {
+      "text": "Hi",
+      "sender": "user"
+    },
+    {
+      "text": "It's nice to talk to you. What's been going on so far today?",
+      "sender": "bot"
+    },
+    {
+      "text": "Hello",
+      "sender": "user",
+      "stress": 0
+    },
+    {
+      "text": "Welcome! It's so nice to connect with you. How's your day going so far?",
+      "sender": "bot",
+      "stress": 0
+    }
+  ],
+  [
+    {
+      "text": "Hi",
+      "sender": "user"
+    },
+    {
+      "text": "Hi there! How can I help you today?",
+      "sender": "bot"
+    }
+  ],
+  [
+    {
+      "text": "Hi",
+      "sender": "user"
+    },
+    {
+      "text": "It's nice to talk to you. What's been going on so far today?",
+      "sender": "bot"
+    },
+    {
+      "text": "Hello",
+      "sender": "user",
+      "stress": 0
+    },
+    {
+      "text": "Welcome! It's so nice to connect with you. How's your day going so far?",
+      "sender": "bot",
+      "stress": 0
+    }
+  ],
+  [
+    {
+      "text": "Hello",
+      "sender": "user",
+      "stress": 0
+    },
+    {
+      "text": "It's nice to meet you. Would you like a minute to take a deep breath and settle in before we talk?",
+      "sender": "bot",
+      "stress": 0
+    }
+  ]
+]
